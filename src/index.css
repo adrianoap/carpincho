@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* True black theme palette mapping */
+  --color-background: #000000;
+  --color-card: #0a0a0a;
+  --color-card-border: #1f1f1f;
+  --color-accent-purple: #8b5cf6; /* El Ático (LGBTQ+) */
+  --color-accent-amber: #f59e0b;  /* La Cantina (Nightlife/Bar) */
+  --color-accent-green: #10b981;  /* La Oficina (IT Tech) */
+  --color-accent-blue: #3b82f6;   /* La Tertulia (Philosophy) */
+}
+
+body {
+  background-color: var(--color-background);
+  color: #f3f4f6; /* Off-white for high-readability on true black */
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
